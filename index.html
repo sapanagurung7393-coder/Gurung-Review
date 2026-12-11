@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>清水・駿河湾クルーズ日帰り研修旅行 2026 | 中部コンピュータ・パティシエ専門学校</title>
+  <style>
+    :root {
+      --primary: #0f4c81;
+      --primary-light: #1e6ba8;
+      --accent: #e67e22;
+      --accent-hover: #d35400;
+      --bg: #f4f7fa;
+      --card-bg: #ffffff;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 10px 25px -5px rgba(15, 76, 129, 0.08), 0 8px 10px -6px rgba(15, 76, 129, 0.04);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* Hero Section */
+    header.hero {
+      background: linear-gradient(135deg, rgba(15, 76, 129, 0.88), rgba(26, 115, 168, 0.85)),
+                  url('images/cruise.jpg') center/cover no-repeat;
+      color: #fff;
+      padding: 4.5rem 1.5rem 3.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .school-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(6px);
+      padding: 0.4rem 1.2rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    header.hero h1 {
+      font-size: clamp(1.7rem, 4vw, 2.7rem);
+      font-weight: 800;
+      margin-bottom: 0.6rem;
+      letter-spacing: 0.03em;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.25);
+    }
+
+    header.hero p.subtitle {
+      font-size: 1.15rem;
+      opacity: 0.95;
+      font-weight: 500;
+    }
+
+    .year-pill {
+      display: inline-block;
+      margin-top: 1.2rem;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      padding: 0.35rem 1.2rem;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      box-shadow: 0 4px 12px rgba(230, 126, 34, 0.4);
+    }
+
+    /* Container */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+    }
+
+    section {
+      margin-bottom: 3.5rem;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 0.4rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Overview Card */
+    .overview-card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 1.8rem;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .overview-item {
+      background: #f8fafc;
+      padding: 1rem 1.2rem;
+      border-radius: 12px;
+      border-left: 4px solid var(--primary);
+    }
+
+    .overview-label {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .overview-value {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    /* Photo Gallery Strip */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .gallery-item {
+      position: relative;
+      height: 200px;
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      background: #cbd5e1;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.07);
+    }
+
+    .gallery-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(transparent, rgba(0,0,0,0.78));
+      color: #fff;
+      font-size: 0.85rem;
+      padding: 1.4rem 0.8rem 0.6rem;
+      font-weight: 600;
+    }
+
+    /* Reviews Section */
+    .reviews-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      background: var(--card-bg);
+      padding: 1.2rem 1.5rem;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+
+    .year-filter {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .year-badge-active {
+      background: var(--primary);
+      color: #fff;
+      padding: 0.35rem 1rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+
+    .btn-post {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 0.75rem 1.4rem;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 4px 12px rgba(230, 126, 34, 0.3);
+    }
+
+    .btn-post:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .empty-reviews {
+      grid-column: 1 / -1;
+      text-align: center;
+      background: var(--card-bg);
+      padding: 3rem 1.5rem;
+      border-radius: 16px;
+      border: 2px dashed #cbd5e1;
+      color: var(--text-muted);
+    }
+
+    .review-card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 1.3rem;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      position: relative;
+    }
+
+    .review-user {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .avatar-box {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: #e0f2fe;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      overflow: hidden;
+      flex-shrink: 0;
+      border: 2px solid var(--primary-light);
+    }
+
+    .avatar-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .user-meta h4 {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .user-meta span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .review-photo {
+      width: 100%;
+      height: 190px;
+      border-radius: 10px;
+      object-fit: cover;
+      cursor: pointer;
+      background: #f1f5f9;
+    }
+
+    .review-title {
+      font-size: 0.96rem;
+      color: var(--text);
+      line-height: 1.6;
+      white-space: pre-line;
+      flex: 1;
+    }
+
+    .review-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 0.6rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+    }
+
+    .review-link-btn {
+      color: var(--primary-light);
+      text-decoration: none;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-delete {
+      background: none;
+      border: none;
+      color: #ef4444;
+      font-size: 0.82rem;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.68);
+      backdrop-filter: blur(4px);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+
+    .modal-backdrop.active {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #fff;
+      border-radius: 18px;
+      max-width: 650px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 1.8rem;
+      position: relative;
+      box-shadow: 0 25px 50px -12px rgba(0,0,0,0.3);
+      animation: popIn 0.2s ease;
+    }
+
+    @keyframes popIn {
+      from { transform: scale(0.95); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.2rem;
+      padding-bottom: 0.8rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-header h3 {
+      font-size: 1.25rem;
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    .btn-close {
+      background: #f1f5f9;
+      border: none;
+      padding: 0.4rem 0.9rem;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--text);
+    }
+
+    /* Form Styles */
+    .form-group {
+      margin-bottom: 1.1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 0.4rem;
+      color: var(--text);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 0.7rem 0.9rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-family: inherit;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(15, 76, 129, 0.15);
+    }
+
+    .file-upload-box {
+      border: 2px dashed #cbd5e1;
+      padding: 0.9rem;
+      border-radius: 10px;
+      background: #f8fafc;
+      text-align: center;
+    }
+
+    .avatar-selector {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+    }
+
+    .emoji-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid var(--border);
+      background: #fff;
+      font-size: 1.35rem;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .emoji-btn.selected {
+      border-color: var(--accent);
+      background: #fff7ed;
+      transform: scale(1.08);
+    }
+
+    .custom-avatar-btn {
+      padding: 0.55rem 1rem;
+      border-radius: 999px;
+      border: 1px solid var(--primary);
+      background: #eff6ff;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+
+    .preview-img {
+      max-height: 140px;
+      border-radius: 8px;
+      margin-top: 0.6rem;
+      display: none;
+    }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 0.9rem;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-weight: 800;
+      cursor: pointer;
+      margin-top: 0.5rem;
+    }
+
+    .btn-submit:hover {
+      background: var(--primary-light);
+    }
+
+    /* Footer */
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 2rem 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    footer .safety-note {
+      color: #fbbf24;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Lightbox */
+    .lightbox-img {
+      width: 100%;
+      max-height: 75vh;
+      object-fit: contain;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="hero">
+    <div class="school-badge">中部コンピュータ・パティシエ専門学校 秋の恒例行事</div>
+    <h1>清水・駿河湾クルーズ日帰り研修旅行</h1>
+    <p class="subtitle">日本の文化と歴史を学ぶ旅</p>
+    <div class="year-pill">2026年度（令和8年度）研修旅行ポートフォリオ</div>
+  </header>
+
+  <main class="container">
+
+    <!-- 旅行概要 -->
+    <section>
+      <h2 class="section-title">📅 旅行概要</h2>
+      <p class="section-desc">2026年度 秋の研修旅行スケジュール・基本情報</p>
+      <div class="overview-card">
+        <div class="overview-item">
+          <div class="overview-label">日程</div>
+          <div class="overview-value">2026年 9月 - 10月 日帰り</div>
+        </div>
+        <div class="overview-item">
+          <div class="overview-label">方面</div>
+          <div class="overview-value">静岡県 清水・久能山エリア</div>
+        </div>
+        <div class="overview-item">
+          <div class="overview-label">集合・出発</div>
+          <div class="overview-value">学校前 8:45配車 / 9:00出発</div>
+        </div>
+        <div class="overview-item">
+          <div class="overview-label">解散予定</div>
+          <div class="overview-value">学校前 19:00着</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 現地フォトギャラリー -->
+    <section>
+      <h2 class="section-title">📸 2026年 研修旅行フォトアルバム</h2>
+      <p class="section-desc">現地で撮影した思い出の写真（クリックで拡大表示）</p>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <!-- 参加者の感想 -->
+    <section>
+      <h2 class="section-title">💬 参加者の感想</h2>
+      <div class="reviews-header">
+        <div class="year-filter">
+          <span>年度を選択：</span>
+          <span class="year-badge-active">2026年</span>
+        </div>
+        <button class="btn-post" onclick="openPostModal()">✍️ 感想を投稿する</button>
+      </div>
+      <div class="reviews-grid" id="reviewsGrid"></div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p class="safety-note">※バス走行中は安全のため必ずシートベルトの着用をお願いいたします。</p>
+    <p>企画手配：株式会社 第一観光</p>
+  </footer>
+
+  <!-- Post Review Modal -->
+  <div class="modal-backdrop" id="postModal" onclick="closeModalOnBg(event, 'postModal')">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>✍️ 研修旅行の感想を投稿</h3>
+        <button class="btn-close" onclick="closeModal('postModal')">閉じる</button>
+      </div>
+      <form id="reviewForm" onsubmit="handlePostSubmit(event)">
+        <div class="form-group">
+          <label for="postYear">参加年度 (Year)</label>
+          <select id="postYear" class="form-control">
+            <option value="2026年" selected>2026年</option>
+            <option value="2027年">2027年</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="postName">名前 (Name)</label>
+          <input type="text" id="postName" class="form-control" placeholder="お名前を入力してください" required>
+        </div>
+
+        <div class="form-group">
+          <label for="postTitle">タイトル / 感想 (Title)</label>
+          <textarea id="postTitle" class="form-control" rows="3" placeholder="研修旅行の思い出や感想を入力してください" required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>思い出の写真 (Photo)</label>
+          <div class="file-upload-box">
+            <input type="file" id="postPhoto" accept="image/*" onchange="handlePhotoUpload(event)">
+            <p id="photoFileName" style="font-size:0.82rem; color:#64748b; margin-top:0.3rem;">選択されていません</p>
+            <img id="photoPreview" class="preview-img" alt="プレビュー">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="postLink">関連リンク (Link URL・任意)</label>
+          <input type<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>清水・駿河湾クルーズ日帰り研修旅行 2026 | 中部コンピュータ・パティシエ専門学校</title>
+  <style>
+    :root {
+      --primary: #0f4c81;
+      --primary-light: #1e6ba8;
+      --accent: #e67e22;
+      --accent-hover: #d35400;
+      --bg: #f4f7fa;
+      --card-bg: #ffffff;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 10px 25px -5px rgba(15, 76, 129, 0.08), 0 8px 10px -6px rgba(15, 76, 129, 0.04);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* Hero Section */
+    header.hero {
+      background: linear-gradient(135deg, #0f4c81, #1a73a8);
+      color: #fff;
+      padding: 4.5rem 1.5rem 3.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header.hero .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.25;
+      pointer-events: none;
+    }
+
+    header.hero .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .school-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(6px);
+      padding: 0.4rem 1.2rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    header.hero h1 {
+      font-size: clamp(1.7rem, 4vw, 2.7rem);
+      font-weight: 800;
+      margin-bottom: 0.6rem;
+      letter-spacing: 0.03em;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.25);
+    }
+
+    header.hero p.subtitle {
+      font-size: 1.15rem;
+      opacity: 0.95;
+      font-weight: 500;
+    }
+
+    .year-pill {
+      display: inline-block;
+      margin-top: 1.2rem;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      padding: 0.35rem 1.2rem;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      box-shadow: 0 4px 12px rgba(230, 126, 34, 0.4);
+    }
+
+    /* Container */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+    }
+
+    section {
+      margin-bottom: 3.5rem;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 0.4rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Overview Card */
+    .overview-card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 1.8rem;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .overview-item {
+      background: #f8fafc;
+      padding: 1rem 1.2rem;
+      border-radius: 12px;
+      border-left: 4px solid var(--primary);
+    }
+
+    .overview-label {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .overview-value {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    /* Photo Gallery Strip */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .gallery-item {
+      position: relative;
+      height: 210px;
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      background: #e2e8f0;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.07);
+    }
+
+    .gallery-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(transparent, rgba(0,0,0,0.78));
+      color: #fff;
+      font-size: 0.85rem;
+      padding: 1.4rem 0.8rem 0.6rem;
+      font-weight: 600;
+    }
+
+    /* Reviews Section */
+    .reviews-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      background: var(--card-bg);
+      padding: 1.2rem 1.5rem;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+
+    .year-filter {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .year-badge-active {
+      background: var(--primary);
+      color: #fff;
+      padding: 0.35rem 1rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+
+    .btn-post {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 0.75rem 1.4rem;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 4px 12px rgba(230, 126, 34, 0.3);
+    }
+
+    .btn-post:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .empty-reviews {
+      grid-column: 1 / -1;
+      text-align: center;
+      background: var(--card-bg);
+      padding: 3rem 1.5rem;
+      border-radius: 16px;
+      border: 2px dashed #cbd5e1;
+      color: var(--text-muted);
+    }
+
+    .review-card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 1.3rem;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      position: relative;
+    }
+
+    .review-user {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .avatar-box {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: #e0f2fe;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      overflow: hidden;
+      flex-shrink: 0;
+      border: 2px solid var(--primary-light);
+    }
+
+    .avatar-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .user-meta h4 {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .user-meta span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .review-photo {
+      width: 100%;
+      height: 190px;
+      border-radius: 10px;
+      object-fit: cover;
+      cursor: pointer;
+      background: #f1f5f9;
+    }
+
+    .review-title {
+      font-size: 0.96rem;
+      color: var(--text);
+      line-height: 1.6;
+      white-space: pre-line;
+      flex: 1;
+    }
+
+    .review-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 0.6rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+    }
+
+    .review-link-btn {
+      color: var(--primary-light);
+      text-decoration: none;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-delete {
+      background: none;
+      border: none;
+      color: #ef4444;
+      font-size: 0.82rem;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.68);
+      backdrop-filter: blur(4px);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+
+    .modal-backdrop.active {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #fff;
+      border-radius: 18px;
+      max-width: 650px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 1.8rem;
+      position: relative;
+      box-shadow: 0 25px 50px -12px rgba(0,0,0,0.3);
+      animation: popIn 0.2s ease;
+    }
+
+    @keyframes popIn {
+      from { transform: scale(0.95); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.2rem;
+      padding-bottom: 0.8rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-header h3 {
+      font-size: 1.25rem;
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    .btn-close {
+      background: #f1f5f9;
+      border: none;
+      padding: 0.4rem 0.9rem;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--text);
+    }
+
+    /* Form Styles */
+    .form-group {
+      margin-bottom: 1.1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 0.4rem;
+      color: var(--text);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 0.7rem 0.9rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-family: inherit;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(15, 76, 129, 0.15);
+    }
+
+    .file-upload-box {
+      border: 2px dashed #cbd5e1;
+      padding: 0.9rem;
+      border-radius: 10px;
+      background: #f8fafc;
+      text-align: center;
+    }
+
+    .avatar-selector {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+    }
+
+    .emoji-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid var(--border);
+      background: #fff;
+      font-size: 1.35rem;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .emoji-btn.selected {
+      border-color: var(--accent);
+      background: #fff7ed;
+      transform: scale(1.08);
+    }
+
+    .custom-avatar-btn {
+      padding: 0.55rem 1rem;
+      border-radius: 999px;
+      border: 1px solid var(--primary);
+      background: #eff6ff;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+
+    .preview-img {
+      max-height: 140px;
+      border-radius: 8px;
+      margin-top: 0.6rem;
+      display: none;
+    }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 0.9rem;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-weight: 800;
+      cursor: pointer;
+      margin-top: 0.5rem;
+    }
+
+    .btn-submit:hover {
+      background: var(--primary-light);
+    }
+
+    /* Footer */
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 2rem 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    footer .safety-note {
+      color: #fbbf24;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Lightbox */
+    .lightbox-img {
+      width: 100%;
+      max-height: 75vh;
+      object-fit: contain;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="hero">
+    <img class="hero-bg smart-img" data-name="cruise" alt="">
+    <div class="hero-content">
+      <div class="school-badge">中部コンピュータ・パティシエ専門学校 秋の恒例行事</div>
+      <h1>清水・駿河湾クルーズ日帰り研修旅行</h1>
+      <p class="subtitle">日本の文化と歴史を学ぶ旅</p>
+      <div class="year-pill">2026年度（令和8年度）研修旅行ポートフォリオ</div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- 旅行概要 -->
+    <section>
+      <h2 class="section-title">📅 旅行概要</h2>
+      <p class="section-desc">2026年度 秋の研修旅行スケジュール・基本情報</p>
+      <div class="overview-card">
+        <div class="overview-item">
+          <div class="overview-label">日程</div>
+          <div class="overview-value">2026年 9月 - 10月 日帰り</div>
+        </div>
+        <div class="overview-item">
+          <div class="overview-label">方面</div>
+          <div class="overview-value">静岡県 清水・久能山エリア</div>
+        </div>
+        <div class="overview-item">
+          <div class="overview-label">集合・出発</div>
+          <div class="overview-value">学校前 8:45配車 / 9:00出発</div>
+        </div>
+        <div class="overview-item">
+          <div class="overview-label">解散予定</div>
+          <div class="overview-value">学校前 19:00着</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 現地フォトギャラリー -->
+    <section>
+      <h2 class="section-title">📸 2026年 研修旅行フォトアルバム</h2>
+      <p class="section-desc">現地で撮影した思い出の写真（クリックで拡大表示）</p>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <!-- 参加者の感想 -->
+    <section>
+      <h2 class="section-title">💬 参加者の感想</h2>
+      <div class="reviews-header">
+        <div class="year-filter">
+          <span>年度を選択：</span>
+          <span class="year-badge-active">2026年</span>
+        </div>
+        <button class="btn-post" onclick="openPostModal()">✍️ 感想を投稿する</button>
+      </div>
+      <div class="reviews-grid" id="reviewsGrid"></div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p class="safety-note">※バス走行中は安全のため必ずシートベルトの着用をお願いいたします。</p>
+    <p>企画手配：株式会社 第一観光</p>
+  </footer>
+
+  <!-- Post Review Modal -->
+  <div class="modal-backdrop" id="postModal" onclick="closeModalOnBg(event, 'postModal')">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>✍️ 研修旅行の感想を投稿</h3>
+        <button class="btn-close" onclick="closeModal('postModal')">閉じる</button>
+      </div>
+      <form id="reviewForm" onsubmit="handlePostSubmit(event)">
+        <div class="form-group">
+          <label for="postYear">参加年度 (Year)</label>
+          <select id="postYear" class="form-control">
+            <option value="2026年" selected>2026年</option>
+            <option value="2027年">2027年</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="postName">名前 (Name)</label>
+          <input type="text" id="postName" class="form-control" placeholder="お名前を入力してください" required>
+        </div>
+
+        <div class="form-group">
+          <label for="postTitle">タイトル / 感想 (Title)</label>
+          <textarea id="postTitle" class="form-control" rows="3" placeholder="研修旅行の思い出や感想を入力してください" required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>思い出の写真 (Photo)</label>
+          <div class="file-upload-box">
+            <input type="file" id="postPhoto" accept="image/*" onchange="handlePhotoUpload(event)">
+            <p id="photoFileName" style="font-size:0.82rem; color:#64748b; margin-top:0.3rem;">選択されていません</p>
+            <img id="photoPreview" class="preview-img" alt="プレビュー">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="postLink">関連リンク (Link URL・任意)</label>
+          <input type="url" id="postLink" class="form-control" placeholder="例: https://example.com（空欄の場合は写真拡大表示）">
+        </div>
+
+        <div class="form-group">
+          <label>アバター選択 (Avatar：アイコン または 自分の写真)</label>
+          <div class="avatar-selector">
+            <button type="button" class="emoji-btn selected" onclick="selectEmoji(this, '🧑‍🎓')">🧑‍🎓</button>
+            <button type="button" class="emoji-btn" onclick="selectEmoji(this, '👩‍🎓')">👩‍🎓</button>
+            <button type="button" class="emoji-btn" onclick="selectEmoji(this, '😊')">😊</button>
+            <button type="button" class="emoji-btn" onclick="selectEmoji(this, '🚢')">🚢</button>
+            <button type="button" class="emoji-btn" onclick="selectEmoji(this, '🗻')">🗻</button>
+            <button type="button" class="emoji-btn" onclick="selectEmoji(this, '📸')">📸</button>
+            <label class="custom-avatar-btn">
+              📷 自分の写真を使う
+              <input type="file" id="avatarFile" accept="image/*" style="display:none" onchange="handleAvatarUpload(event)">
+            </label>
+          </div>
+          <img id="avatarPreview" class="preview-img" style="width:60px; height:60px; border-radius:50%; object-fit:cover;" alt="アバタープレビュー">
+        </div>
+
+        <button type="submit" class="btn-submit">OK（投稿して公開）</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" onclick="closeModalOnBg(event, 'lightboxModal')">
+    <div class="modal-box" style="text-align:center;">
+      <div class="modal-header">
+        <h3 id="lightboxTitle">写真拡大表示</h3>
+        <button class="btn-close" onclick="closeModal('lightboxModal')">閉じる</button>
+      </div>
+      <img id="lightboxImg" class="lightbox-img" src="" alt="拡大写真">
+    </div>
+  </div>
+
+  <script>
+    // フォトギャラリーリスト（拡張子なしの名前だけ指定）
+    const ALL_PHOTOS = [
+      { name: 'lunch', caption: 'はとばキッチン ビュッフェランチ' },
+      { name: 'dream-plaza', caption: 'エスパルスドリームプラザ観覧車' },
+      { name: 'cruise', caption: '駿河湾クルーズ船からの眺め' },
+      { name: 'miho-pine', caption: '三保の松原 松並木遊歩道' },
+      { name: 'member-1', caption: '三保の松原での記念ショット' },
+      { name: 'kunozan-shrine', caption: '国宝 久能山東照宮 社殿' }
+    ];
+
+    // 複数のフォルダ・拡張子候補を自動で試すスマートローダー
+    function attachSmartImage(imgEl, baseName) {
+      const candidates = [
+        `images/${baseName}.jpg`,
+        `images/${baseName}.jpeg`,
+        `images/${baseName}.JPG`,
+        `images/${baseName}.JPEG`,
+        `images/${baseName}.png`,
+        `images/${baseName}.jpg.jpg`,
+        `images/${baseName}.jpg.jpeg`,
+        `${baseName}.jpg`,
+        `${baseName}.jpeg`,
+        `${baseName}.JPG`,
+        `${baseName}.JPEG`,
+        `${baseName}.png`
+      ];
+      let idx = 0;
+      imgEl.onerror = function() {
+        idx++;
+        if (idx < candidates.length) {
+          imgEl.src = candidates[idx];
+        } else {
+          imgEl.onerror = null;
+        }
+      };
+      imgEl.src = candidates[0];
+    }
+
+    // フォトギャラリーを描画
+    function renderGallery() {
+      const grid = document.getElementById('galleryGrid');
+      grid.innerHTML = '';
+      ALL_PHOTOS.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'gallery-item';
+
+        const img = document.createElement('img');
+        img.alt = item.caption;
+        attachSmartImage(img, item.name);
+
+        const cap = document.createElement('div');
+        cap.className = 'gallery-caption';
+        cap.textContent = item.caption;
+
+        card.appendChild(img);
+        card.appendChild(cap);
+        card.onclick = () => openLightbox(img.src, item.caption);
+        grid.appendChild(card);
+      });
+
+      // ヘッダー背景画像にも適用
+      document.querySelectorAll('.smart-img').forEach(img => {
+        attachSmartImage(img, img.dataset.name);
+      });
+    }
+
+    let selectedEmoji = '🧑‍🎓';
+    let uploadedPhotoData = '';
+    let uploadedAvatarData = '';
+
+    // レビュー取得・描画
+    function getReviews() {
+      const saved = localStorage.getItem('shimizu_reviews_2026_clean');
+      return saved ? JSON.parse(saved) : [];
+    }
+
+    function renderReviews() {
+      const reviews = getReviews();
+      const grid = document.getElementById('reviewsGrid');
+
+      if (reviews.length === 0) {
+        grid.innerHTML = `
+          <div class="empty-reviews">
+            <p style="font-size:1.05rem; font-weight:700; color:#1e293b; margin-bottom:0.4rem;">まだ感想の投稿がありません</p>
+            <p style="font-size:0.9rem;">右上の「✍️ 感想を投稿する」ボタンから、最初の感想と思い出の写真を投稿してください！</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = reviews.map(rev => {
+        const avatarHtml = rev.avatarType === 'image'
+          ? `<img src="${rev.avatarValue}" alt="${rev.name}" onerror="this.parentElement.textContent='🧑‍🎓'">`
+          : rev.avatarValue;
+
+        const photoHtml = rev.photo
+          ? `<img src="${rev.photo}" class="review-photo" alt="${rev.name}の写真" onclick="handleReviewMedia('${rev.photo}', '${rev.link}', '${rev.name}')">`
+          : '';
+
+        const actionLabel = rev.link
+          ? `<a href="${rev.link}" target="_blank" rel="noopener" class="review-link-btn">🔗 関連リンクを開く ➔</a>`
+          : (rev.photo ? `<span class="review-link-btn" onclick="openLightbox('${rev.photo}', '${rev.name}の思い出写真')">🔍 写真を拡大</span>` : '<span></span>');
+
+        return `
+          <div class="review-card">
+            <div class="review-user">
+              <div class="avatar-box">${avatarHtml}</div>
+              <div class="user-meta">
+                <h4>💬 ${rev.name}</h4>
+                <span>${rev.year} 参加者</span>
+              </div>
+            </div>
+            ${photoHtml}
+            <p class="review-title">${rev.title}</p>
+            <div class="review-footer">
+              ${actionLabel}
+              <button class="btn-delete" onclick="deleteReview('${rev.id}')">🗑️ 削除</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // 投稿モーダル操作
+    function openPostModal() {
+      document.getElementById('reviewForm').reset();
+      uploadedPhotoData = '';
+      uploadedAvatarData = '';
+      selectedEmoji = '🧑‍🎓';
+      document.getElementById('photoFileName').textContent = '選択されていません';
+      document.getElementById('photoPreview').style.display = 'none';
+      document.getElementById('avatarPreview').style.display = 'none';
+      document.querySelectorAll('.emoji-btn').forEach((b, i) => b.classList.toggle('selected', i === 0));
+      document.getElementById('postModal').classList.add('active');
+    }
+
+    function selectEmoji(btn, emoji) {
+      selectedEmoji = emoji;
+      uploadedAvatarData = '';
+      document.getElementById('avatarPreview').style.display = 'none';
+      document.querySelectorAll('.emoji-btn').forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+    }
+
+    function handlePhotoUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      document.getElementById('photoFileName').textContent = file.name;
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        uploadedPhotoData = ev.target.result;
+        const img = document.getElementById('photoPreview');
+        img.src = uploadedPhotoData;
+        img.style.display = 'inline-block';
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function handleAvatarUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(ev) {
+        uploadedAvatarData = ev.target.result;
+        document.querySelectorAll('.emoji-btn').forEach(b => b.classList.remove('selected'));
+        const img = document.getElementById('avatarPreview');
+        img.src = uploadedAvatarData;
+        img.style.display = 'inline-block';
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function handlePostSubmit(e) {
+      e.preventDefault();
+      const newReview = {
+        id: 'custom_' + Date.now(),
+        year: document.getElementById('postYear').value,
+        name: document.getElementById('postName').value.trim(),
+        title: document.getElementById('postTitle').value.trim(),
+        photo: uploadedPhotoData || '',
+        link: document.getElementById('postLink').value.trim(),
+        avatarType: uploadedAvatarData ? 'image' : 'emoji',
+        avatarValue: uploadedAvatarData || selectedEmoji
+      };
+
+      const saved = localStorage.getItem('shimizu_reviews_2026_clean');
+      const custom = saved ? JSON.parse(saved) : [];
+      custom.unshift(newReview);
+      localStorage.setItem('shimizu_reviews_2026_clean', JSON.stringify(custom));
+
+      closeModal('postModal');
+      renderReviews();
+    }
+
+    function deleteReview(id) {
+      if (!confirm('この投稿を削除しますか？')) return;
+      const saved = localStorage.getItem('shimizu_reviews_2026_clean');
+      if (!saved) return;
+      const filtered = JSON.parse(saved).filter(item => item.id !== id);
+      localStorage.setItem('shimizu_reviews_2026_clean', JSON.stringify(filtered));
+      renderReviews();
+    }
+
+    function handleReviewMedia(photo, link, name) {
+      if (link) {
+        window.open(link, '_blank', 'noopener');
+      } else {
+        openLightbox(photo, `${name}の思い出写真`);
+      }
+    }
+
+    function openLightbox(src, title) {
+      document.getElementById('lightboxTitle').textContent = title || '写真拡大表示';
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxModal').classList.add('active');
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('active');
+    }
+
+    function closeModalOnBg(e, id) {
+      if (e.target.id === id) closeModal(id);
+    }
+
+    // 初期描画
+    renderGallery();
+    renderReviews();
+  </script>
+</body>
+</html>
